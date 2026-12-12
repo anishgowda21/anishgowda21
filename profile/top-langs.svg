@@ -32,19 +32,19 @@
 <g clip-path="url(#bar)">
   <g class="grow">
     
-    <rect x="24.0" y="56" width="88.38" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="24.0" y="56" width="88.19" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="112.38" y="56" width="71.47" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="112.19" y="56" width="71.32" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="183.85" y="56" width="66.25" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="183.51" y="56" width="66.95" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="250.11" y="56" width="36.09" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="250.46" y="56" width="36.01" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="286.2" y="56" width="34.68" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="286.47" y="56" width="34.61" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="320.88" y="56" width="27.14" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="321.08" y="56" width="27.08" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="348.02" y="56" width="67.98" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="348.16" y="56" width="67.84" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
     
   </g>
 </g>
@@ -64,7 +64,7 @@
 <g class="fade" style="animation-delay: 420ms">
   <circle cx="29.0" cy="118" r="5" fill="#00ADD8"/>
   <text class="name" x="42.0" y="122">Go</text>
-  <text class="pct" x="204.0" y="122" text-anchor="end">16.9%</text>
+  <text class="pct" x="204.0" y="122" text-anchor="end">17.1%</text>
 </g>
 
 <g class="fade" style="animation-delay: 480ms">
