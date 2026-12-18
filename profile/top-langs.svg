@@ -32,19 +32,19 @@
 <g clip-path="url(#bar)">
   <g class="grow">
     
-    <rect x="24.0" y="56" width="88.19" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="24.0" y="56" width="88.12" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="112.19" y="56" width="71.32" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="112.12" y="56" width="70.86" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="183.51" y="56" width="66.95" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="182.99" y="56" width="66.9" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="250.46" y="56" width="36.01" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="249.88" y="56" width="36.0" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="286.47" y="56" width="34.61" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="285.88" y="56" width="34.58" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="321.08" y="56" width="27.08" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="320.47" y="56" width="27.06" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="348.16" y="56" width="67.84" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="347.53" y="56" width="68.47" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
     
   </g>
 </g>
@@ -58,7 +58,7 @@
 <g class="fade" style="animation-delay: 360ms">
   <circle cx="225.0" cy="92" r="5" fill="#3178c6"/>
   <text class="name" x="238.0" y="96">TypeScript</text>
-  <text class="pct" x="400.0" y="96" text-anchor="end">18.2%</text>
+  <text class="pct" x="400.0" y="96" text-anchor="end">18.1%</text>
 </g>
 
 <g class="fade" style="animation-delay: 420ms">
@@ -88,7 +88,7 @@
 <g class="fade" style="animation-delay: 660ms">
   <circle cx="29.0" cy="170" r="5" fill="#8b949e"/>
   <text class="name" x="42.0" y="174">Other</text>
-  <text class="pct" x="204.0" y="174" text-anchor="end">17.3%</text>
+  <text class="pct" x="204.0" y="174" text-anchor="end">17.5%</text>
 </g>
 
 
