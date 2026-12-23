@@ -32,19 +32,19 @@
 <g clip-path="url(#bar)">
   <g class="grow">
     
-    <rect x="24.0" y="56" width="86.74" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="24.0" y="56" width="86.54" height="10" fill="#3178c6" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="110.74" y="56" width="82.18" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="110.54" y="56" width="81.98" height="10" fill="#3572A5" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="192.92" y="56" width="66.54" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="192.52" y="56" width="67.2" height="10" fill="#00ADD8" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="259.46" y="56" width="33.39" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="259.72" y="56" width="33.31" height="10" fill="#e34c26" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="292.85" y="56" width="32.01" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="293.03" y="56" width="31.94" height="10" fill="#00B4AB" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="324.86" y="56" width="25.05" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="324.97" y="56" width="24.99" height="10" fill="#555555" stroke="#1a1b26" stroke-width="1.5"/>
     
-    <rect x="349.91" y="56" width="66.09" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
+    <rect x="349.96" y="56" width="66.04" height="10" fill="#8b949e" stroke="#1a1b26" stroke-width="1.5"/>
     
   </g>
 </g>
@@ -58,13 +58,13 @@
 <g class="fade" style="animation-delay: 360ms">
   <circle cx="225.0" cy="92" r="5" fill="#3572A5"/>
   <text class="name" x="238.0" y="96">Python</text>
-  <text class="pct" x="400.0" y="96" text-anchor="end">21.0%</text>
+  <text class="pct" x="400.0" y="96" text-anchor="end">20.9%</text>
 </g>
 
 <g class="fade" style="animation-delay: 420ms">
   <circle cx="29.0" cy="118" r="5" fill="#00ADD8"/>
   <text class="name" x="42.0" y="122">Go</text>
-  <text class="pct" x="204.0" y="122" text-anchor="end">17.0%</text>
+  <text class="pct" x="204.0" y="122" text-anchor="end">17.1%</text>
 </g>
 
 <g class="fade" style="animation-delay: 480ms">
@@ -76,7 +76,7 @@
 <g class="fade" style="animation-delay: 540ms">
   <circle cx="29.0" cy="144" r="5" fill="#00B4AB"/>
   <text class="name" x="42.0" y="148">Dart</text>
-  <text class="pct" x="204.0" y="148" text-anchor="end">8.2%</text>
+  <text class="pct" x="204.0" y="148" text-anchor="end">8.1%</text>
 </g>
 
 <g class="fade" style="animation-delay: 600ms">
@@ -88,7 +88,7 @@
 <g class="fade" style="animation-delay: 660ms">
   <circle cx="29.0" cy="170" r="5" fill="#8b949e"/>
   <text class="name" x="42.0" y="174">Other</text>
-  <text class="pct" x="204.0" y="174" text-anchor="end">16.9%</text>
+  <text class="pct" x="204.0" y="174" text-anchor="end">16.8%</text>
 </g>
 
 
